@@ -17,11 +17,11 @@
       "project": "jobbox_esp2_hmi",
       "schema": 1,
       "target": "jobbox-esp2-s3-n16r8",
-      "version": "0.8.44+55",
-      "build": 55,
-      "size": 1482544,
-      "url": "https://raw.githubusercontent.com/trbach777/jobbox-ota-firmware/main/esp2/firmware-0.8.44-build55.bin",
-      "sha256": "2e6b3597df8268ec9dfca56da9736126e492338e25f8683a65d468c9ccfbb8c7"
+      "version": "0.8.45+56",
+      "build": 56,
+      "size": 1492064,
+      "url": "https://raw.githubusercontent.com/trbach777/jobbox-ota-firmware/main/esp2/firmware-0.8.45-build56.bin",
+      "sha256": "4cdd6cb485fc58c68f1d32a216022dfcaa7018becc6939d0691aa293b65a215a"
     }
   ],
   "checks": {
@@ -29,11 +29,10 @@
     "esp2_no_embedded_wifi_or_private_ai_config": true
   },
   "validation": {
-    "host": "Existing506976UI assertions and all DSP/voice/HMI/memory/listener/dust regressions passed. New shared C guide tests dates, scope, units, conditional limits, aliases, category isolation and MCP bounds.",
-    "bounds": "All-guide MCP content12354bytes; tools catalog5631bytes; both leave512bytes below16384limit.",
-    "generation": "Browser safety-data equals reviewed JSON; actual C string tools catalog parses and includes industrial_emissions.",
-    "esp_build": "ESP32-S3 build passed with Wall/Wextra/Werror",
-    "apk": "Android0.1.16 built, signed and verified locally; APK not in public firmware repo",
-    "device": "pending OTA, cloud tools registration and spoken question; current reachability checked separately."
+    "host": "506976UI assertions and all existing DSP/voice/HMI/listener/memory/dust regressions passed. New simulation tests cover both mappings, allA/B/C, exact80/100/200percent severity boundaries, standard100ug example, single/all3/partial/ties/ranking, missing/NaN/stale/futureclock, invalid config and nonmutation.",
+    "bounds": "All-guide MCP13939bytes, tools catalog6161bytes; single/all3 simulator JSON bounded below11000bytes.",
+    "android": "7JS tests pass;0.1.17signedAPK built, embedded guide matches generated source.",
+    "firmware": "ESP32-S3 full/final build passed with Wall/Wextra/Werror",
+    "device": "IP192.168.2.24 unreachable; install and spoken acceptance pending."
   }
 }

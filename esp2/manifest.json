@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "jobbox-esp2-s3-n16r8",
-  "version": "0.8.44+55",
-  "build": 55,
-  "size": 1482544,
-  "url": "https://raw.githubusercontent.com/trbach777/jobbox-ota-firmware/main/esp2/firmware-0.8.44-build55.bin",
-  "sha256": "2e6b3597df8268ec9dfca56da9736126e492338e25f8683a65d468c9ccfbb8c7"
+  "version": "0.8.45+56",
+  "build": 56,
+  "size": 1492064,
+  "url": "https://raw.githubusercontent.com/trbach777/jobbox-ota-firmware/main/esp2/firmware-0.8.45-build56.bin",
+  "sha256": "4cdd6cb485fc58c68f1d32a216022dfcaa7018becc6939d0691aa293b65a215a"
 }

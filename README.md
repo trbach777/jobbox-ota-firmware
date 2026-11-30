@@ -579,3 +579,34 @@ cross-checked against the final Vietnamese text of the user-provided legal
 reference. The MOIT attachment foreword has blank enactment fields, so it is
 not used as sole date evidence. Review dated2026-11-30; this is not continuous
 automated legal updating or a specific workshop compliance assessment.
+
+## Explicit educational TT45 comparison (ESP2 0.8.45+56)
+
+At the user's request, this model assumes comparable dust/standard-gas
+conditions for an educational arithmetic comparison instead of refusing due
+to dust type. New MCP basis tt45_simulation returns fresh readings/locations,
+above/below/equal, difference/percentage and a named simulation danger level
+for one or all three sites, then ranking/ties. Missing readings remain missing.
+Explicit original workplace/ambient/internal comparators remain available.
+
+User confirmed correct unit mapping:rawug/m3 divided1000 -> assumedmg/Nm3.
+Default reference is columnB,Table2 PM row18:80mg/Nm3 =80000rawug/m3. The
+reference row is an educational assumption, not proof of specific workshop
+applicability. A separate numeric presentation mapping requires explicit
+request and is not the selected default.
+
+Simulation danger bands are project policy:below80percent low;80through100
+attention;above100through200 high;above200 veryhigh. They are not TT45
+health-risk classifications or physical workplace compliance verdicts. The
+shared guide and MCP instructions state this and prioritize a direct answer.
+Example100ug/m3 maps0.1mg/Nm3,99.875percent below80,simulation risk low.
+
+No change to raw recordings, SD/Drive/statistics, calibration, physical sensor
+validation, fan/AUTO control, voice buffers, HMI, Wi-Fi, partitions or ESP1.
+Android0.1.17 signed APK is prepared locally and not published in this repo.
+
+Validation: existing regressions plus both unit mappings,A/B/C, severity
+boundaries, single/all3/partial/ties/ranking, stale/missing/NaN/invalid config,
+standard100ug example and nonmutation tests passed. All-guide MCP content
+13939bytes and catalog6161bytes fit16384.7JS tests, signedAPK parity and
+ESP32-S3 build passed. Live device installation and spoken acceptance pending.
