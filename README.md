@@ -610,3 +610,25 @@ boundaries, single/all3/partial/ties/ranking, stale/missing/NaN/invalid config,
 standard100ug example and nonmutation tests passed. All-guide MCP content
 13939bytes and catalog6161bytes fit16384.7JS tests, signedAPK parity and
 ESP32-S3 build passed. Live device installation and spoken acceptance pending.
+
+## Direct dust assessment wording (ESP2 0.8.46+57)
+
+Replaces the spoken phrase low simulation level with direct dust/zone wording
+for this configured educational scenario:low dust/in the assessment safe zone, near
+threshold/attention, high/above the assessment safe threshold, or veryhigh/danger
+warning under the selected assessment thresholds. Spoken templates omit the Vietnamese words for model at the user request; metadata retains the scenario scope. The assessment precedes the numeric
+comparison. Structured fields dust_level_label,assessment_label and
+assessment_scope carry the same mapping. Shared guide and MCP instructions
+use the same phrasing. Model context remains explicit; simulation=true and
+legal_conclusion=SIMULATION_ONLY are preserved. These labels are not actual
+occupational-health assurances or statutory hazard classifications.
+
+No changes to the confirmed1000unit factor,columnB80000ugreference, project
+0.8/1/2ratio boundaries, raw data, locations, missing-data handling, thresholds,
+AUTO/fans, voice DSP,HMI,PSRAM/Wi-Fi/partitions or ESP1. Android0.1.18 is
+prepared locally, not published to this firmware repo.
+
+Validation: all existing regressions and new assessment label/scope/old-phrase
+checks passed. MCP guide14990bytes and catalog6299bytes fit16384 with envelope
+margin.7JS tests,signedAPK byte parity and ESP32-S3 build passed. Live device
+installation and spoken wording acceptance remain pending.
