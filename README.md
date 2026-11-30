@@ -546,3 +546,36 @@ ESP32-S3 build and linker checks pass; image1472672bytes fits both3014656byte
 OTA slots with1541984bytes spare. ESP1, Android, voice buffers, fan/AUTO control,
 C1 correction and raw SD/Drive records are unchanged. Installation and live
 heap/touch acceptance are pending.
+
+## TT45/2024 industrial-emission knowledge (ESP2 0.8.44+55)
+
+Adds a reviewed Vietnamese industrial_emissions guide category for Circular
+45/2024/TT-BTNMT and QCVN19:2024/BTNMT. It covers enactment/effective dates,
+conditional transition through2031 and2032/local earlier schedules, zonesA/B/C
+and defaultB when unclassified, conditional Table2 PM row18 limits, standard
+gas conditions and source links. Values are educational regulation facts, not
+a new automatic compliance verdict or controller thresholds. Workplace PM2.5
+from the three named positions is not treated as stack PM, including the
+sensor near the common exhaust fan. Live readings/ranking should still be
+reported when requested, before explaining the measurement-scope difference.
+
+Knowledge is generated once into firmware and browser/APK data. The existing
+regulations category includes this topic; unrelated categories stay isolated.
+The MCP catalog explicitly routesTT45/QCVN19 questions to this guide. No voice,
+HMI, sensor, calibration, Wi-Fi, partition, fan/AUTO or archive changes. ESP1
+stays0.1.36+37; Android0.1.16 is available locally, not in this public repo.
+
+Validation: prior UI/DSP/voice/HMI/listener/memory/dust tests plus new guide
+scope/date/unit/limits/isolation/alias tests passed. All-guide MCP content is
+12354bytes and the tools catalog5631bytes, within the16384byte bound. Shared
+JSON/browser parity, ESP32-S3 build and signed APK packaging passed. Device
+installation, cloud catalog registration and spoken acceptance remain pending.
+
+Sources: official Gazette dates at
+https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2024-tt-btnmt-43829/54222.htm
+and regulation attachment on MOIT at
+https://moit.gov.vn/upload/2005517/20250105/QCVN_19_2024_Khi_thai_cong_nghiep_Signed_886ba.pdf
+cross-checked against the final Vietnamese text of the user-provided legal
+reference. The MOIT attachment foreword has blank enactment fields, so it is
+not used as sole date evidence. Review dated2026-11-30; this is not continuous
+automated legal updating or a specific workshop compliance assessment.

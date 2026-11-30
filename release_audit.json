@@ -17,11 +17,11 @@
       "project": "jobbox_esp2_hmi",
       "schema": 1,
       "target": "jobbox-esp2-s3-n16r8",
-      "version": "0.8.43+54",
-      "build": 54,
-      "size": 1472672,
-      "url": "https://raw.githubusercontent.com/trbach777/jobbox-ota-firmware/main/esp2/firmware-0.8.43-build54.bin",
-      "sha256": "c7601885142dd3dcde5052035d6076f0e3c941b2111f860dc7edf1c0e331ea7b"
+      "version": "0.8.44+55",
+      "build": 55,
+      "size": 1482544,
+      "url": "https://raw.githubusercontent.com/trbach777/jobbox-ota-firmware/main/esp2/firmware-0.8.44-build55.bin",
+      "sha256": "2e6b3597df8268ec9dfca56da9736126e492338e25f8683a65d468c9ccfbb8c7"
     }
   ],
   "checks": {
@@ -29,8 +29,11 @@
     "esp2_no_embedded_wifi_or_private_ai_config": true
   },
   "validation": {
-    "host": "506976 UI assertions plus DSP/voice/HMI/dust/listener regressions pass. HMI diagnostics privacy/timestamps and timeout command context tested. New memory service tests valid/overlapping/oversize/empty/capped partition enumerations, failure hook, scoped canary result and loop/stack watermarks.",
-    "build": "ESP32-S3 build with Wall/Wextra/Werror passed; linker verifies5application objects59200bytes in PSRAM; compiled partition fit and nonoverlap pass.",
-    "hardware": "pending installation, heap check and a repeat touch test; this is a memory optimization and diagnostic build, not a claimed fix for physical touch failure."
+    "host": "Existing506976UI assertions and all DSP/voice/HMI/memory/listener/dust regressions passed. New shared C guide tests dates, scope, units, conditional limits, aliases, category isolation and MCP bounds.",
+    "bounds": "All-guide MCP content12354bytes; tools catalog5631bytes; both leave512bytes below16384limit.",
+    "generation": "Browser safety-data equals reviewed JSON; actual C string tools catalog parses and includes industrial_emissions.",
+    "esp_build": "ESP32-S3 build passed with Wall/Wextra/Werror",
+    "apk": "Android0.1.16 built, signed and verified locally; APK not in public firmware repo",
+    "device": "pending OTA, cloud tools registration and spoken question; current reachability checked separately."
   }
 }
