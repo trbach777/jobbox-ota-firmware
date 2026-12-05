@@ -6,33 +6,26 @@
       "project": "jobbox_esp1",
       "schema": 1,
       "target": "jobbox-esp1-s3-n16r8",
-      "version": "0.1.36+37",
-      "build": 37,
-      "size": 1176960,
-      "url": "https://raw.githubusercontent.com/trbach777/jobbox-ota-firmware/main/esp1/firmware-0.1.36-build37.bin",
-      "sha256": "168dcb5ecb9b162946beb5f77a1a79ce9dea12d4b8266f73ab3c7bab5a66ffec"
+      "version": "0.1.37+38",
+      "build": 38,
+      "size": 1177184,
+      "url": "https://raw.githubusercontent.com/trbach777/jobbox-ota-firmware/main/esp1/firmware-0.1.37-build38.bin",
+      "sha256": "0a26c942e56a4aec11cdfb7012075c4abfc88865cd89aadfcefaaf1366dec96a"
     },
     {
       "node": "esp2",
       "project": "jobbox_esp2_hmi",
       "schema": 1,
       "target": "jobbox-esp2-s3-n16r8",
-      "version": "0.8.46+57",
-      "build": 57,
-      "size": 1494784,
-      "url": "https://raw.githubusercontent.com/trbach777/jobbox-ota-firmware/main/esp2/firmware-0.8.46-build57.bin",
-      "sha256": "c0a7fe4d27eca00f5cdcb197a8f4ce4dec95a44f4b67fa103c455976d0d1a2b2"
+      "version": "0.8.47+58",
+      "build": 58,
+      "size": 1495440,
+      "url": "https://raw.githubusercontent.com/trbach777/jobbox-ota-firmware/main/esp2/firmware-0.8.47-build58.bin",
+      "sha256": "ffe18d0be9812ef38dff7b00b54ce635801198f26769584f7f49cc8e9191b8cd"
     }
   ],
   "checks": {
     "esp1_no_embedded_wifi_or_private_ai_config": true,
     "esp2_no_embedded_wifi_or_private_ai_config": true
-  },
-  "validation": {
-    "host": "506976UI assertions and all original regressions pass; added assertions cover new label/scope mapping at each severity, absence of old spoken phrases and retained numerical comparisons.",
-    "bounds": "All-guide MCP14990bytes and tools catalog6299bytes plus512byte envelope margin fit16384.",
-    "android": "7JS tests passed,0.1.18APK signed and embedded guide verified byte-identical.",
-    "firmware": "ESP32-S3 build passed Wall/Wextra/Werror",
-    "hardware": "installation and speech acceptance pending"
   }
 }

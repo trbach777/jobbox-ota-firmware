@@ -632,3 +632,27 @@ Validation: all existing regressions and new assessment label/scope/old-phrase
 checks passed. MCP guide14990bytes and catalog6299bytes fit16384 with envelope
 margin.7JS tests,signedAPK byte parity and ESP32-S3 build passed. Live device
 installation and spoken wording acceptance remain pending.
+
+## APM10 over-range and independent sensor display (2026-12-06)
+
+Update ESP2 to 0.8.47+58 first, then ESP1 to 0.1.37+38 using
+Settings > OTA > Check > Update > Confirm on the HMI.
+
+Checksum-valid C1 APM10 values above 1000 ug/m3 now remain live samples
+and are explicitly flagged OVER_RANGE. The numeric value used internally
+is capped at 1000; this is a measurement limit, not an exact concentration.
+AUTO selects the configured highest fan stage while C1 is over range.
+Normal readings clear the flag. CRC errors and missing data remain faults.
+
+HMI and web show >1000 with an over-range label. C2 and C3 continue to
+display independently when C1 is invalid. Live voice reports identify the
+over-range sensor and its location rather than claim an exact reading.
+SD CSV includes an over_range column; existing CSV files remain unchanged.
+Over-range samples do not establish a display-offset calibration baseline.
+
+Validation: both ESP32-S3 release builds and their partition size checks
+passed. ESP1 and ESP2 host regression suites passed, including CRC/range,
+AUTO and recovery, independent display and older-packet compatibility.
+Packaging checked project identity, release sequence, size and SHA-256,
+and rejected embedded Wi-Fi/private AI configuration. Device installation
+and real sensor acceptance are pending owner confirmation on the HMI.
